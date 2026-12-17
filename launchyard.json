@@ -1,0 +1,93 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Flint Climber",
+    "slug": "flint-climber",
+    "genre": "platformer",
+    "seed": 820508304,
+    "os_target": "windows",
+    "edition": "rust-web",
+    "language": "rust",
+    "components": {
+      "hazard": {
+        "slot": "hazard",
+        "id": "swooping_bats",
+        "name": "Swooping Bats",
+        "desc": "Flying enemies that bob through the air"
+      },
+      "movement": {
+        "slot": "movement",
+        "id": "classic_jump",
+        "name": "Classic Jump",
+        "desc": "A fixed arc, like the old console platformers"
+      },
+      "rules": {
+        "slot": "rules",
+        "id": "flag_dash",
+        "name": "Flag Dash",
+        "desc": "Reach the flag at the end of every level",
+        "extra": {
+          "controls": "Left and Right to run, Up or W to jump. Hold a direction while jumping to leap forward.",
+          "intro": "Run right, jump the pits and stomp enemies. Reach the flag to finish the level."
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "pixel",
+        "name": "Pixel Art",
+        "desc": "Hard-edged blocks like an old console",
+        "extra": {
+          "font": "\"Courier New\", Courier, monospace",
+          "frame": "solid",
+          "radius": "0px"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "ocean_pulse",
+        "name": "Ocean Pulse",
+        "desc": "Sky blue on deep navy, calm sine-wave sound",
+        "extra": {
+          "accent": "#38BDF8",
+          "bg": "#06182B",
+          "danger": "#FB7185",
+          "root": "146.83",
+          "scale": "0, 2, 4, 7, 9",
+          "tempo": "96",
+          "text": "#DFF3FF",
+          "wave": "Sine"
+        }
+      }
+    },
+    "params": {
+      "hazards": 3,
+      "height": 15,
+      "hue_shift": 1,
+      "targets": 7,
+      "tick_ms": 98,
+      "tone_shift": 4,
+      "turn_limit": 864,
+      "width": 29
+    },
+    "description": "Flint Climber is a platformer with Classic Jump movement, Swooping Bats as hazards and Flag Dash rules. It gets harder as you play, keeps your best score and has sound synthesized in code. Rust, browser window; covered by tests, no extra dependencies."
+  },
+  "fingerprint": "0b00cbb3a3f8773ef5e005bcc91bb7df9cc496c63f7b728d9f308960549e9bde",
+  "files": [
+    "Cargo.toml",
+    "src/lib.rs",
+    "src/base.rs",
+    "src/main.rs",
+    "src/rng.rs",
+    "tests/cli.rs",
+    "README.md",
+    "src/gui.rs",
+    "src/app.rs",
+    "src/audio.rs",
+    "assets/index.html",
+    "tests/gui.rs",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
